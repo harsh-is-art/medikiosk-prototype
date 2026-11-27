@@ -1,0 +1,12 @@
+{
+  "name": "medikiosk",
+  "version": "1.0.0",
+  "description": "MediKiosk - AI-Powered Patient Intake & Priority Triage for Indian Hospital OPDs (with AYUSH)",
+  "scripts": {
+    "server": "cd server && node server.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "render-build": "cd client && npm install && npm run build && cd ../server && npm install",
+    "start": "cd server && npm start"
+  }
+}

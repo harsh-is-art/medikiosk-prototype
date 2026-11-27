@@ -1,0 +1,2153 @@
+[
+  {
+    "id": "pat-1789186281238-a37a48",
+    "token": "OPD-GEN-111",
+    "createdAt": "2026-09-12T04:11:21.239Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": "Immediate clinical attention required",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Cough and cold",
+      "hpi": {
+        "duration": "1-4 weeks",
+        "severity": 8,
+        "associatedSymptoms": [
+          "Nausea / Vomiting",
+          "Sleep disturbance"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Type 2 Diabetes Mellitus",
+          "Hypertension (High BP)"
+        ],
+        "allergies": "Sulfa Drugs",
+        "currentMeds": "Metformin (Sugar), Telmisartan / Amlodipine (BP)"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": [
+          "knee_pain"
+        ]
+      },
+      "ayush": {
+        "enabled": false,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "Dr_Sharma_OPD_Jayesh_Mathur.png",
+      "extractedText": "DR. S.K. Sharma, MD (MEDICINE) - MAX OPD CLINIC\nREG NO: MCI-44281 | DATE: 28-AUG-2026\nPATIENT: Jayesh Mathur, AGE: 42/M\nDIAGNOSIS: ESSENTIAL HYPERTENSION\n\nRX:\n1. TAB. TELMISARTAN 40MG - 1 TAB OD (MORNING)\n2. TAB. METFORMIN 500MG SR - 1 TAB BD AFTER FOOD\n3. TAB. ATORVASTATIN 10MG - 1 TAB HS (NIGHT)\n\nADVICE:\n- CHECK FASTING BLOOD SUGAR & LIPID PROFILE\n- LOW SODIUM DIET\n- REVIEW AFTER 3 WEEKS WITH REPORT"
+    },
+    "summary": {
+      "chiefComplaint": "Cough and cold (Duration: 1-4 weeks, Severity: 8/10)",
+      "hpi": "Patient presents to OPD with Cough and cold lasting 1-4 weeks. Severity rated at 8/10. Associated features include: Nausea / Vomiting, Sleep disturbance. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Type 2 Diabetes Mellitus, Hypertension (High BP). Prior Surgeries: None. Drug Allergies: Sulfa Drugs. Active Medications: Metformin (Sugar), Telmisartan / Amlodipine (BP). Previous prescription document reviewed via OCR.",
+      "ros": "Musculoskeletal: knee_pain",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    }
+  },
+  {
+    "id": "pat-1789150332646-1cc3c2",
+    "token": "OPD-GEN-110",
+    "createdAt": "2026-09-11T18:12:12.646Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": "Immediate clinical attention required",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Chronic knee and joint pain",
+      "hpi": {
+        "duration": ">1 month",
+        "severity": 8,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [
+          "Type 2 Diabetes Mellitus",
+          "Hypertension (High BP)"
+        ],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": "Metformin (Sugar), Telmisartan / Amlodipine (BP)"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": [
+          "knee_pain"
+        ]
+      },
+      "ayush": {
+        "enabled": false,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Chronic knee and joint pain (Duration: >1 month, Severity: 8/10)",
+      "hpi": "Patient presents to OPD with Chronic knee and joint pain lasting >1 month. Severity rated at 8/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Type 2 Diabetes Mellitus, Hypertension (High BP). Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: Metformin (Sugar), Telmisartan / Amlodipine (BP).",
+      "ros": "Musculoskeletal: knee_pain",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1789150067677-9c9719",
+    "token": "OPD-GEN-109",
+    "createdAt": "2026-09-11T18:07:47.677Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": "Immediate clinical attention required",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Chronic knee and joint pain",
+      "hpi": {
+        "duration": ">1 month",
+        "severity": 5,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension (High BP)",
+          "Type 2 Diabetes Mellitus"
+        ],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": "Telmisartan / Amlodipine (BP), Metformin (Sugar)"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": [
+          "knee_pain"
+        ]
+      },
+      "ayush": {
+        "enabled": false,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Chronic knee and joint pain (Duration: >1 month, Severity: 5/10)",
+      "hpi": "Patient presents to OPD with Chronic knee and joint pain lasting >1 month. Severity rated at 5/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension (High BP), Type 2 Diabetes Mellitus. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: Telmisartan / Amlodipine (BP), Metformin (Sugar).",
+      "ros": "Musculoskeletal: knee_pain",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1789150027364-851c7d",
+    "token": "OPD-GEN-108",
+    "createdAt": "2026-09-11T18:07:07.364Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": "Immediate clinical attention required",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Chronic knee and joint pain",
+      "hpi": {
+        "duration": ">1 month",
+        "severity": 8,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [
+          "Type 2 Diabetes Mellitus",
+          "Hypertension (High BP)"
+        ],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": "Metformin (Sugar), Telmisartan / Amlodipine (BP)"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": [
+          "knee_pain"
+        ]
+      },
+      "ayush": {
+        "enabled": false,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Chronic knee and joint pain (Duration: >1 month, Severity: 8/10)",
+      "hpi": "Patient presents to OPD with Chronic knee and joint pain lasting >1 month. Severity rated at 8/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Type 2 Diabetes Mellitus, Hypertension (High BP). Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: Metformin (Sugar), Telmisartan / Amlodipine (BP).",
+      "ros": "Musculoskeletal: knee_pain",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1789149972341-1187f9",
+    "token": "AYUSH-107",
+    "createdAt": "2026-09-11T18:06:12.342Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Sunita Sharma",
+      "abhaId": "91-8822-1144-5566",
+      "age": 42,
+      "gender": "Female",
+      "phone": "Not provided",
+      "address": "Local"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "ayush": {
+        "prakriti": "Pitta",
+        "koshtha": "Mridu",
+        "agni": "Tikshnagni",
+        "enabled": true
+      },
+      "pastHistory": {
+        "allergies": "None",
+        "currentMeds": "Pantoprazole 40mg",
+        "conditions": [
+          "Acid Peptic Disease"
+        ]
+      },
+      "ros": {
+        "musculoskeletal": [],
+        "neuro": [],
+        "cardiac": [],
+        "gi": [
+          "Burning pain"
+        ],
+        "respiratory": []
+      },
+      "hpi": {
+        "duration": "5 days",
+        "associatedSymptoms": [
+          "Heartburn",
+          "Belching"
+        ],
+        "severity": 7
+      },
+      "chiefComplaint": "Severe acidity and abdominal discomfort"
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Severe acidity and abdominal discomfort (Duration: 5 days, Severity: 7/10)",
+      "hpi": "Patient presents to OPD with Severe acidity and abdominal discomfort lasting 5 days. Severity rated at 7/10. Associated features include: Heartburn, Belching. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Acid Peptic Disease. Prior Surgeries: None. Drug Allergies: None. Active Medications: Pantoprazole 40mg.",
+      "ros": "GI: Burning pain",
+      "ayushParameters": "Prakriti: Pitta; Agni: Tikshnagni; Koshtha: Mridu; Bala: Madhyama; Satmya: Madhyama; Nidra: Sukha. Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1789149423685-90f023",
+    "token": "AYUSH-109",
+    "createdAt": "2026-09-11T17:57:03.685Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Test Patient",
+      "abhaId": "12-3456-7890-1234",
+      "age": 30,
+      "gender": "Male",
+      "phone": "Not provided",
+      "address": "Local"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "ayush": {
+        "prakriti": "Vata-Pitta",
+        "koshtha": "Madhyama",
+        "agni": "Samagni",
+        "enabled": true
+      },
+      "pastHistory": {
+        "allergies": "None",
+        "currentMeds": "Amlodipine",
+        "conditions": [
+          "Hypertension"
+        ]
+      },
+      "ros": {
+        "musculoskeletal": [],
+        "neuro": [],
+        "cardiac": [],
+        "gi": [],
+        "respiratory": []
+      },
+      "hpi": {
+        "duration": "3 days",
+        "associatedSymptoms": [
+          "Nausea"
+        ],
+        "severity": 6
+      },
+      "chiefComplaint": "Fever and headache"
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Fever and headache (Duration: 3 days, Severity: 6/10)",
+      "hpi": "Patient presents to OPD with Fever and headache lasting 3 days. Severity rated at 6/10. Associated features include: Nausea. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension. Prior Surgeries: None. Drug Allergies: None. Active Medications: Amlodipine.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Prakriti: Vata-Pitta; Agni: Samagni; Koshtha: Madhyama; Bala: Madhyama; Satmya: Madhyama; Nidra: Sukha. Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1789149256589-cd3ba2",
+    "token": "OPD-GEN-108",
+    "createdAt": "2026-09-11T17:54:16.589Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": "Immediate clinical attention required",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Chronic knee and joint pain",
+      "hpi": {
+        "duration": "<2 days",
+        "severity": 8,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension (High BP)",
+          "Type 2 Diabetes Mellitus"
+        ],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": "Telmisartan / Amlodipine (BP), Metformin (Sugar)"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": [
+          "knee_pain"
+        ]
+      },
+      "ayush": {
+        "enabled": false,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Chronic knee and joint pain (Duration: <2 days, Severity: 8/10)",
+      "hpi": "Patient presents to OPD with Chronic knee and joint pain lasting <2 days. Severity rated at 8/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension (High BP), Type 2 Diabetes Mellitus. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: Telmisartan / Amlodipine (BP), Metformin (Sugar).",
+      "ros": "Musculoskeletal: knee_pain",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1789149191313-b4af8b",
+    "token": "OPD-GEN-107",
+    "createdAt": "2026-09-11T17:53:11.317Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": "Immediate clinical attention required",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Chronic knee and joint pain",
+      "hpi": {
+        "duration": ">1 month",
+        "severity": 8,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [
+          "Type 2 Diabetes Mellitus",
+          "Hypertension (High BP)"
+        ],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": "Metformin (Sugar), Telmisartan / Amlodipine (BP)"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": [
+          "knee_pain"
+        ]
+      },
+      "ayush": {
+        "enabled": false,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Chronic knee and joint pain (Duration: >1 month, Severity: 8/10)",
+      "hpi": "Patient presents to OPD with Chronic knee and joint pain lasting >1 month. Severity rated at 8/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Type 2 Diabetes Mellitus, Hypertension (High BP). Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: Metformin (Sugar), Telmisartan / Amlodipine (BP).",
+      "ros": "Musculoskeletal: knee_pain",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1788663508599-c79086",
+    "token": "EMERG-113",
+    "createdAt": "2026-09-06T02:58:28.600Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Walk-in Patient",
+      "abhaId": "GUEST-297946",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "Extreme pain severity indicated (Score 9-10/10). Patient requires immediate bedside triage nurse evaluation and analgesia assessment.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Cough and cold",
+      "hpi": {
+        "duration": "1-4 weeks",
+        "severity": 9,
+        "associatedSymptoms": [
+          "Nausea / Vomiting",
+          "Loss of appetite",
+          "Sleep disturbance",
+          "Swelling in joints/face",
+          "Chills with fever"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": ""
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Cough and cold (Duration: 1-4 weeks, Severity: 9/10)",
+      "hpi": "Patient presents to OPD with Cough and cold lasting 1-4 weeks. Severity rated at 9/10. Associated features include: Nausea / Vomiting, Loss of appetite, Sleep disturbance, Swelling in joints/face, Chills with fever. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: No prior documented chronic conditions. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: No active prescription reported.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Madhyama (Medium); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1788648464482-be0417",
+    "token": "EMERG-112",
+    "createdAt": "2026-09-05T22:47:44.482Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "URGENT: Acute chest pain / tightness reported. Immediate priority triage: ECG and nurse bedside evaluation required.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Severe chest pain and tightness",
+      "hpi": {
+        "duration": "<2 days",
+        "severity": 5,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": ""
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Severe chest pain and tightness (Duration: <2 days, Severity: 5/10)",
+      "hpi": "Patient presents to OPD with Severe chest pain and tightness lasting <2 days. Severity rated at 5/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: No prior documented chronic conditions. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: No active prescription reported.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Madhyama (Medium); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "🚨 PRIORITY RED FLAG TRIGGERED: Acute symptoms with potential life-threatening etiology detected (Severe chest pain and tightness, severity 5/10). Immediate nursing triage, bedside vitals, ECG, and emergency physician evaluation initiated."
+    }
+  },
+  {
+    "id": "pat-1788648317093-62c83e",
+    "token": "EMERG-111",
+    "createdAt": "2026-09-05T22:45:17.093Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Jayesh Mathur",
+      "abhaId": "14-8821-4920-5112",
+      "age": 42,
+      "gender": "Male",
+      "phone": "+91 98765 11223",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "URGENT CARDIAC: Acute chest pain / tightness reported. Immediate priority triage: ECG and nurse bedside evaluation required.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Follow-up for Hypertension and High Fasting Glucose",
+      "hpi": {
+        "duration": "3 weeks",
+        "severity": 4,
+        "associatedSymptoms": [
+          "Mild dizziness"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension",
+          "Type 2 Diabetes"
+        ],
+        "surgeries": "None",
+        "allergies": "Penicillin",
+        "currentMeds": "Telmisartan 40mg, Metformin 500mg"
+      },
+      "ros": {
+        "cardiac": [
+          "No active chest pain"
+        ],
+        "respiratory": [
+          "Clear breathing"
+        ]
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta",
+        "agni": "Samagni",
+        "koshtha": "Madhyama"
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "Dr_Sharma_OPD_Jayesh_Mathur.png",
+      "extractedText": "DR. S.K. Sharma, MD (MEDICINE) - MAX OPD CLINIC\nREG NO: MCI-44281 | DATE: 28-AUG-2026\nPATIENT: Jayesh Mathur, AGE: 42/M\nRX:\n1. TAB. TELMISARTAN 40MG - 1 TAB OD\n2. TAB. METFORMIN 500MG SR - 1 TAB BD\n\n[STAFF VERIFIED NOTES: Patient confirmed allergy to penicillin; Blood pressure verified 130/85 mmHg]"
+    },
+    "summary": {
+      "chiefComplaint": "Follow-up for Hypertension and High Fasting Glucose (Duration: 3 weeks, Severity: 4/10)",
+      "hpi": "Patient presents to OPD with Follow-up for Hypertension and High Fasting Glucose lasting 3 weeks. Severity rated at 4/10. Associated features include: Mild dizziness. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension, Type 2 Diabetes. Prior Surgeries: None. Drug Allergies: Penicillin. Active Medications: Telmisartan 40mg, Metformin 500mg. Previous prescription document reviewed via OCR.",
+      "ros": "Cardiac: No active chest pain; Respiratory: Clear breathing",
+      "ayushParameters": "Prakriti: Vata-Pitta; Agni: Samagni; Koshtha: Madhyama; Bala: Madhyama; Satmya: Madhyama; Nidra: Sukha. Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    }
+  },
+  {
+    "id": "pat-1788647945129-d1b142",
+    "token": "EMERG-110",
+    "createdAt": "2026-09-05T22:39:05.129Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Jayesh Mathur",
+      "abhaId": "14-8821-4920-5112",
+      "age": 42,
+      "gender": "Male",
+      "phone": "+91 98765 11223",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "URGENT CARDIAC: Acute chest pain / tightness reported. Immediate priority triage: ECG and nurse bedside evaluation required.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Follow-up for Hypertension and High Fasting Glucose",
+      "hpi": {
+        "duration": "3 weeks",
+        "severity": 4,
+        "associatedSymptoms": [
+          "Mild dizziness"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension",
+          "Type 2 Diabetes"
+        ],
+        "surgeries": "None",
+        "allergies": "Penicillin",
+        "currentMeds": "Telmisartan 40mg, Metformin 500mg"
+      },
+      "ros": {
+        "cardiac": [
+          "No active chest pain"
+        ],
+        "respiratory": [
+          "Clear breathing"
+        ]
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta",
+        "agni": "Samagni",
+        "koshtha": "Madhyama"
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "Dr_Sharma_OPD_Jayesh_Mathur.png",
+      "extractedText": "DR. S.K. Sharma, MD (MEDICINE) - MAX OPD CLINIC\nREG NO: MCI-44281 | DATE: 28-AUG-2026\nPATIENT: Jayesh Mathur, AGE: 42/M\nRX:\n1. TAB. TELMISARTAN 40MG - 1 TAB OD\n2. TAB. METFORMIN 500MG SR - 1 TAB BD\n\n[STAFF VERIFIED NOTES: Patient confirmed allergy to penicillin; Blood pressure verified 130/85 mmHg]"
+    },
+    "summary": {
+      "chiefComplaint": "Follow-up for Hypertension and High Fasting Glucose (Duration: 3 weeks, Severity: 4/10)",
+      "hpi": "Patient presents to OPD with Follow-up for Hypertension and High Fasting Glucose lasting 3 weeks. Severity rated at 4/10. Associated features include: Mild dizziness. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension, Type 2 Diabetes. Prior Surgeries: None. Drug Allergies: Penicillin. Active Medications: Telmisartan 40mg, Metformin 500mg. Previous prescription document reviewed via OCR.",
+      "ros": "Cardiac: No active chest pain; Respiratory: Clear breathing",
+      "ayushParameters": "Prakriti: Vata-Pitta; Agni: Samagni; Koshtha: Madhyama; Bala: Madhyama; Satmya: Madhyama; Nidra: Sukha. Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    }
+  },
+  {
+    "id": "pat-1788647369119-1e5402",
+    "token": "OPD-GEN-109",
+    "createdAt": "2026-09-05T22:29:29.119Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": "Immediate clinical attention required",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Cough and cold",
+      "hpi": {
+        "duration": "1-4 weeks",
+        "severity": 7,
+        "associatedSymptoms": [
+          "Nausea / Vomiting",
+          "Loss of appetite",
+          "Sleep disturbance",
+          "Chills with fever",
+          "Swelling in joints/face"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Thyroid Disorder",
+          "Hypertension (High BP)",
+          "Asthma / Breathing Problem",
+          "Type 2 Diabetes Mellitus"
+        ],
+        "allergies": "Aspirin / NSAIDs (Brufen)",
+        "currentMeds": "Atorvastatin (Cholesterol), Aspirin / Clopidogrel, Telmisartan / Amlodipine (BP)"
+      },
+      "ros": {
+        "cardiac": [
+          "ankle_swelling",
+          "palpitations"
+        ],
+        "respiratory": [],
+        "gi": [
+          "heartburn",
+          "loose_motions",
+          "constipation",
+          "cramps"
+        ],
+        "neuro": [],
+        "musculoskeletal": [
+          "joint_stiffness"
+        ]
+      },
+      "ayush": {
+        "enabled": false,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "priscription.jpeg",
+      "extractedText": "7\nमत Shantilal Memb\n/                Pa ~,                               Vidyawati                                           T.\n\nPE     K            |                      Oy\n\"= KSHETRAPAL HOSPITAL MY . --\nis            A aT & RESEARCH C  5               ही\n\nका                    MULT] SPECIALS          ON oer Contre Ajmer)\neB PROTECTING LIE            a Unit of Kshetrapal E¥¢ ‘Hospital & Las\"                                                                     कि           ,\nen                 _tommeit ग\n॥|    मर      J          =                      EITTAAY\nTT 111] 1] seme Bris             .\nUH No 1 KHRC-017048-26           age! Sex      438 ASH\nFrtame dw mESKENIR              Mote No        mew oats E235, 00Y | OF\nSO oni DR ABHISHEK YADAV Reg. No 37160     Pa nment      {GAS         =\nAdress   GLILABAR                                जि              Zz\nAJMER RAJASTHAN                                       RoHS Card Ne\nTID No                                    = \\E\nJ a!          a rg              oh        23  न\nवि                  ors      | -\nDa rama Hist ae नि  es, pain Score (10\np=       Ton pin (YIN,            दि -\npr Drag Aig Addison HY NL                 Coat Counseling (Reaured गण! 2\nरन्सान्तम Oiagnesis 2 Gitkent” Syndr [osreb Arh             .\n[x fs                           mE Advised       जाय {Dose 7 Route Fad\nEanaon            -\nass           ए८1६ HUT —(D              Tl\nht 2-० डे               Re\nnhl          ८ «४८८०४ IT  Lp oh BF                -\n५७3        =                       J        :\n(arose om) otal               LoDMY.\n22                  wt\n“®\ninvesugation & Advice                                      \\ +3\nशा८ LGA 2-0 (en).                  * ATR ler\naise |                      ं\n-                       M.-H            v.                 P\n$A न 20000 330)       |    AOE  :\n{ Kehatragal Hosplial Vuttiagestetity!\n“Rs hay                 i   & Research Contre, मैप कक  pH)               .\nait [NR          ति     wil\nA             मत हे न +duisdons\nही\nN\nTH 2b               DT vono tomy Bb + X3udo *\n[RERETNT पपिए)      ol Renvows & Ulm Loom  Ung BY 00 ना PN\nVL YL RA \"PRT    हु) Ttandind $V           ”\nPipe wa!                C             Org 45 oe ४\nजान gw\nlie NE PI       OT REG ony IS | अवरक  Pens\n              pail\nEE सवा\nSector -                           wuts\n. Panshahee! Nagar, Ajmer. Ph. No, 9116002892, 01452970501 to 03,\neee § a er               , Email: info@hkshetrapalhospital.\nun  2  EE,                      गए mn\nNEL ete Be     bas i पा wy\nTESS” as 5 FE Re\nHIB Ea SC:   Kn IPG day YY  1S  3   or  Nii ashe\noT sl सा; ATR     कर     ee  - 5\nArT पद की th Zee OES Sir gre  ;\n%   ]  4 rE Nuh oe  कर शक  i vy\nX EX 4 Se ile  Tose  ih 7 io 3) 0 ite te Sn!\nपक al A id     fe gr  40 Sst Se a कर\nBh CRE Val   d     REIL Fob EL RARE Pana su कस\nकु RE A YIP a कक Fa So  iN a\na  hae   Col TE nan 2 की म्था मर  aa  fs ar   THRE\n५  किन png Ea     gel A\nपके नरक Ls HRN SI ERA\npe Es    जन दया   EINE किस मे TEAR AIA सिम\nRH Edy TIER Sta Talay RAD   NE anak ks"
+    },
+    "summary": {
+      "chiefComplaint": "Cough and cold (Duration: 1-4 weeks, Severity: 7/10)",
+      "hpi": "Patient presents to OPD with Cough and cold lasting 1-4 weeks. Severity rated at 7/10. Associated features include: Nausea / Vomiting, Loss of appetite, Sleep disturbance, Chills with fever, Swelling in joints/face. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Thyroid Disorder, Hypertension (High BP), Asthma / Breathing Problem, Type 2 Diabetes Mellitus. Prior Surgeries: None. Drug Allergies: Aspirin / NSAIDs (Brufen). Active Medications: Atorvastatin (Cholesterol), Aspirin / Clopidogrel, Telmisartan / Amlodipine (BP). Previous prescription document reviewed via OCR.",
+      "ros": "Cardiac: ankle_swelling, palpitations; GI: heartburn, loose_motions, constipation, cramps; Musculoskeletal: joint_stiffness",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    }
+  },
+  {
+    "id": "pat-1788647176729-5d5bef",
+    "token": "EMERG-108",
+    "createdAt": "2026-09-05T22:26:16.729Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Jayesh Mathur",
+      "abhaId": "14-8821-4920-5112",
+      "age": 42,
+      "gender": "Male",
+      "phone": "+91 98765 11223",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "URGENT CARDIAC: Acute chest pain / tightness reported. Immediate priority triage: ECG and nurse bedside evaluation required.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Follow-up for Hypertension and High Fasting Glucose",
+      "hpi": {
+        "duration": "3 weeks",
+        "severity": 4,
+        "associatedSymptoms": [
+          "Mild dizziness"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension",
+          "Type 2 Diabetes"
+        ],
+        "surgeries": "None",
+        "allergies": "Penicillin",
+        "currentMeds": "Telmisartan 40mg, Metformin 500mg"
+      },
+      "ros": {
+        "cardiac": [
+          "No active chest pain"
+        ],
+        "respiratory": [
+          "Clear breathing"
+        ]
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta",
+        "agni": "Samagni",
+        "koshtha": "Madhyama"
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "Dr_Sharma_OPD_Jayesh_Mathur.png",
+      "extractedText": "DR. S.K. Sharma, MD (MEDICINE) - MAX OPD CLINIC\nREG NO: MCI-44281 | DATE: 28-AUG-2026\nPATIENT: Jayesh Mathur, AGE: 42/M\nRX:\n1. TAB. TELMISARTAN 40MG - 1 TAB OD\n2. TAB. METFORMIN 500MG SR - 1 TAB BD\n\n[STAFF VERIFIED NOTES: Patient confirmed allergy to penicillin; Blood pressure verified 130/85 mmHg]"
+    },
+    "summary": {
+      "chiefComplaint": "Follow-up for Hypertension and High Fasting Glucose (Duration: 3 weeks, Severity: 4/10)",
+      "hpi": "Patient presents to OPD with Follow-up for Hypertension and High Fasting Glucose lasting 3 weeks. Severity rated at 4/10. Associated features include: Mild dizziness. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension, Type 2 Diabetes. Prior Surgeries: None. Drug Allergies: Penicillin. Active Medications: Telmisartan 40mg, Metformin 500mg. Previous prescription document reviewed via OCR.",
+      "ros": "Cardiac: No active chest pain; Respiratory: Clear breathing",
+      "ayushParameters": "Prakriti: Vata-Pitta; Agni: Samagni; Koshtha: Madhyama; Bala: Madhyama; Satmya: Madhyama; Nidra: Sukha. Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    }
+  },
+  {
+    "id": "pat-1788647168139-17397c",
+    "token": "EMERG-107",
+    "createdAt": "2026-09-05T22:26:08.139Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Jayesh Mathur",
+      "abhaId": "14-8821-4920-5112",
+      "age": 42,
+      "gender": "Male",
+      "phone": "+91 98765 11223",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "URGENT CARDIAC: Acute chest pain / tightness reported. Immediate priority triage: ECG and nurse bedside evaluation required.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Follow-up for Hypertension and High Fasting Glucose",
+      "hpi": {
+        "duration": "3 weeks",
+        "severity": 4,
+        "associatedSymptoms": [
+          "Mild dizziness"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension",
+          "Type 2 Diabetes"
+        ],
+        "surgeries": "None",
+        "allergies": "Penicillin",
+        "currentMeds": "Telmisartan 40mg, Metformin 500mg"
+      },
+      "ros": {
+        "cardiac": [
+          "No active chest pain"
+        ],
+        "respiratory": [
+          "Clear breathing"
+        ]
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta",
+        "agni": "Samagni",
+        "koshtha": "Madhyama"
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "Dr_Sharma_OPD_Jayesh_Mathur.png",
+      "extractedText": "DR. S.K. Sharma, MD (MEDICINE) - MAX OPD CLINIC\nREG NO: MCI-44281 | DATE: 28-AUG-2026\nPATIENT: Jayesh Mathur, AGE: 42/M\nRX:\n1. TAB. TELMISARTAN 40MG - 1 TAB OD\n2. TAB. METFORMIN 500MG SR - 1 TAB BD\n\n[STAFF VERIFIED NOTES: Patient confirmed allergy to penicillin; Blood pressure verified 130/85 mmHg]"
+    },
+    "summary": {
+      "chiefComplaint": "Follow-up for Hypertension and High Fasting Glucose (Duration: 3 weeks, Severity: 4/10)",
+      "hpi": "Patient presents to OPD with Follow-up for Hypertension and High Fasting Glucose lasting 3 weeks. Severity rated at 4/10. Associated features include: Mild dizziness. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension, Type 2 Diabetes. Prior Surgeries: None. Drug Allergies: Penicillin. Active Medications: Telmisartan 40mg, Metformin 500mg. Previous prescription document reviewed via OCR.",
+      "ros": "Cardiac: No active chest pain; Respiratory: Clear breathing",
+      "ayushParameters": "Prakriti: Vata-Pitta; Agni: Samagni; Koshtha: Madhyama; Bala: Madhyama; Satmya: Madhyama; Nidra: Sukha. Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    }
+  },
+  {
+    "id": "pat-1788646387309-becbb2",
+    "token": "AYUSH-107",
+    "createdAt": "2026-09-05T22:13:07.313Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": "Immediate clinical attention required",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Heartburn and acid reflux (Amlapitta)",
+      "hpi": {
+        "duration": "<2 days",
+        "severity": 5,
+        "associatedSymptoms": [
+          "Profuse Sweating"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": ""
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Heartburn and acid reflux (Amlapitta) (Duration: <2 days, Severity: 5/10)",
+      "hpi": "Patient presents to OPD with Heartburn and acid reflux (Amlapitta) lasting <2 days. Severity rated at 5/10. Associated features include: Profuse Sweating. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: No prior documented chronic conditions. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: No active prescription reported.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Madhyama (Medium); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1788623999675-1447c2",
+    "token": "EMERG-110",
+    "createdAt": "2026-09-05T15:59:59.675Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "Patient reports acute shortness of breath or resting respiratory compromise. Immediate SpO2 pulse oximetry, airway check and oxygenation support required.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Shortness of breath at rest",
+      "hpi": {
+        "duration": "<2 days",
+        "severity": 5,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": ""
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Shortness of breath at rest (Duration: <2 days, Severity: 5/10)",
+      "hpi": "Patient presents to OPD with Shortness of breath at rest lasting <2 days. Severity rated at 5/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: No prior documented chronic conditions. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: No active prescription reported.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Madhyama (Medium); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1788623479290-0d2fa8",
+    "token": "EMERG-109",
+    "createdAt": "2026-09-05T15:51:19.290Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "URGENT: Acute chest pain / tightness reported. Immediate priority triage: ECG and nurse bedside evaluation required.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Severe chest pain and tightness",
+      "hpi": {
+        "duration": "<2 days",
+        "severity": 5,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": ""
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Severe chest pain and tightness (Duration: <2 days, Severity: 5/10)",
+      "hpi": "Patient presents to OPD with Severe chest pain and tightness lasting <2 days. Severity rated at 5/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: No prior documented chronic conditions. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: No active prescription reported.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Madhyama (Medium); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "🚨 PRIORITY RED FLAG TRIGGERED: Acute symptoms with potential life-threatening etiology detected (Severe chest pain and tightness, severity 5/10). Immediate nursing triage, bedside vitals, ECG, and emergency physician evaluation initiated."
+    }
+  },
+  {
+    "id": "pat-1788623436137-847d77",
+    "token": "AYUSH-108",
+    "createdAt": "2026-09-05T15:50:36.137Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Normal Walkin Patient",
+      "abhaId": "14-9999-8888-7777",
+      "age": 35,
+      "gender": "Female",
+      "phone": "Not provided",
+      "address": "Local"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Joint and knee pain",
+      "hpi": {
+        "duration": "1 to 4 weeks",
+        "severity": 4,
+        "associatedSymptoms": []
+      },
+      "pastHistory": {
+        "conditions": [],
+        "allergies": "None"
+      },
+      "ros": {},
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Pitta"
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Joint and knee pain (Duration: 1 to 4 weeks, Severity: 4/10)",
+      "hpi": "Patient presents to OPD with Joint and knee pain lasting 1 to 4 weeks. Severity rated at 4/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: No prior documented chronic conditions. Prior Surgeries: None. Drug Allergies: None. Active Medications: No active prescription reported.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Prakriti: Pitta; Agni: Samagni (Balanced); Koshtha: Madhyama (Moderate); Bala: Madhyama; Satmya: Madhyama; Nidra: Sukha. Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1788623436101-1c4377",
+    "token": "EMERG-107",
+    "createdAt": "2026-09-05T15:50:36.102Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Test RedFlag Patient",
+      "abhaId": "14-1111-2222-3333",
+      "age": 52,
+      "gender": "Male",
+      "phone": "Not provided",
+      "address": "Local"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "CRITICAL: Acute retrosternal chest pain with diaphoresis, dyspnea or high severity. High suspicion of Acute Coronary Syndrome (ACS/STEMI). Immediate 12-lead ECG, oxygenation and triage nurse alert.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Severe chest pain and tightness",
+      "hpi": {
+        "duration": "<2 days",
+        "severity": 8,
+        "associatedSymptoms": [
+          "sweating"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension"
+        ],
+        "allergies": "NKDA"
+      },
+      "ros": {},
+      "ayush": {
+        "enabled": false
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Severe chest pain and tightness (Duration: <2 days, Severity: 8/10)",
+      "hpi": "Patient presents to OPD with Severe chest pain and tightness lasting <2 days. Severity rated at 8/10. Associated features include: sweating. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension. Prior Surgeries: None. Drug Allergies: NKDA. Active Medications: No active prescription reported.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "🚨 PRIORITY RED FLAG TRIGGERED: Acute symptoms with potential life-threatening etiology detected (Severe chest pain and tightness, severity 8/10). Immediate nursing triage, bedside vitals, ECG, and emergency physician evaluation initiated."
+    },
+    "overriddenBy": "Dr. A. K. Sen",
+    "updatedAt": "2026-09-05T15:50:36.130Z"
+  },
+  {
+    "id": "pat-1788597282668-dabce5",
+    "token": "AYUSH-108",
+    "createdAt": "2026-09-05T08:34:42.668Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Chronic knee and joint pain",
+      "hpi": {
+        "duration": "1-4 weeks",
+        "severity": 7,
+        "associatedSymptoms": [
+          "Nausea / Vomiting",
+          "Dizziness",
+          "Shortness of breath"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension (High BP)",
+          "Heart Disease / Prior Stent"
+        ],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": ""
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [],
+        "neuro": [
+          "Numbness / Tingling in feet or hands",
+          "Frequent dizziness or vertigo"
+        ],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Chronic knee and joint pain (Duration: 1-4 weeks, Severity: 7/10)",
+      "hpi": "Patient presents to OPD with Chronic knee and joint pain lasting 1-4 weeks. Severity rated at 7/10. Associated features include: Nausea / Vomiting, Dizziness, Shortness of breath. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension (High BP), Heart Disease / Prior Stent. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: No active prescription reported.",
+      "ros": "Neurological: Numbness / Tingling in feet or hands, Frequent dizziness or vertigo",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Madhyama (Medium); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1788594447254-308c7a",
+    "token": "EMERG-107",
+    "createdAt": "2026-09-05T07:47:27.262Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "CRITICAL CARDIAC: Acute severe chest pain with high severity or breathlessness. Immediate ECG & Triage Nurse alert.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Cough and cold",
+      "hpi": {
+        "duration": "1-4 weeks",
+        "severity": 7,
+        "associatedSymptoms": [
+          "Nausea / Vomiting",
+          "Dizziness",
+          "Sleep disturbance"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Type 2 Diabetes Mellitus",
+          "Hypertension (High BP)",
+          "Thyroid Disorder"
+        ],
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": ""
+      },
+      "ros": {
+        "cardiac": [
+          "Retrosternal chest pressure / tightness",
+          "Swelling in ankles or legs"
+        ],
+        "respiratory": [],
+        "gi": [
+          "Heartburn / Acid reflux",
+          "Chronic constipation / Hard stool"
+        ],
+        "neuro": [],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Cough and cold (Duration: 1-4 weeks, Severity: 7/10)",
+      "hpi": "Patient presents to OPD with Cough and cold lasting 1-4 weeks. Severity rated at 7/10. Associated features include: Nausea / Vomiting, Dizziness, Sleep disturbance. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Type 2 Diabetes Mellitus, Hypertension (High BP), Thyroid Disorder. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: No active prescription reported.",
+      "ros": "Cardiac: Retrosternal chest pressure / tightness, Swelling in ankles or legs; GI: Heartburn / Acid reflux, Chronic constipation / Hard stool",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Madhyama (Medium); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    }
+  },
+  {
+    "id": "pat-1788544272723-b2e40d",
+    "token": "EMERG-107",
+    "createdAt": "2026-09-04T17:51:12.723Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "CRITICAL CARDIAC: Acute severe chest pain with high severity or breathlessness. Immediate ECG & Triage Nurse alert.",
+    "status": "waiting",
+    "consultedAt": null,
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": " fever and chills.",
+      "hpi": {
+        "duration": ">1 month",
+        "severity": 5,
+        "associatedSymptoms": [
+          "Nausea / Vomiting",
+          "Profuse Sweating",
+          "Shortness of breath",
+          "Dizziness",
+          "Loss of appetite",
+          "Swelling in joints/face",
+          "Chills with fever",
+          "Sleep disturbance"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "No chronic illness"
+        ],
+        "allergies": "Aspirin / NSAIDs (Brufen)",
+        "currentMeds": "Telmisartan / Amlodipine (BP), Metformin (Sugar), Atorvastatin (Cholesterol), Aspirin / Clopidogrel, Thyroxine"
+      },
+      "ros": {
+        "cardiac": [
+          "Retrosternal chest pressure / tightness",
+          "Swelling in ankles or legs",
+          "Palpitations / Rapid heartbeat"
+        ],
+        "respiratory": [
+          "Shortness of breath at rest",
+          "Wheezing or whistling sounds",
+          "Persistent cough with phlegm"
+        ],
+        "gi": [
+          "Heartburn / Acid reflux",
+          "Abdominal cramps or pain",
+          "Chronic constipation / Hard stool",
+          "Loose motions / Diarrhea"
+        ],
+        "neuro": [
+          "Numbness / Tingling in feet or hands",
+          "Frequent dizziness or vertigo",
+          "Blurred or altered vision"
+        ],
+        "musculoskeletal": [
+          "Lower back or cervical pain",
+          "Knee joint pain & crepitus",
+          "Morning joint stiffness >30 mins"
+        ]
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Madhyama (Medium)",
+          "satmya": "Madhyama (Mixed)",
+          "nidra": "Alpa (Disturbed)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "WhatsApp Image 2026-09-04 at 8.08.34 PM.jpeg",
+      "extractedText": "vidyawati Sh antilal Memos “A B\nWT LT NS) DI'TAL\n- \"HOSPIIAY Gs\ngn DARREL RE 4 ci CENTRE = ead\n1x 4 on spEQALITY & Kt SEARCH 2 TRE nen\nses ROTECTHO LSE Unit of Kshetrapa! EYE H pital Lasik 12% __——=\nhalite ——— 19\n= GonerAIORE Token NO 2 2\n1 . 6 : 5570872028 11 Fast\nARO VII geome 224550 2508 Rate |\nKHRC-017049-2 A I ex 3619739438 cash | 4\nwar. SAYESH MATHUR Mobis NEW ECR TEROLOS i\nEEAPK MATLIRY Reg: No 37160 Panel ent 2 ie\nGis Card No = 2b\nA —— 192\n—eeay eT\n1 EE EEE\nyoy ee oe Tr | =\nor aelle= EE =\nnel =\n: = iH Yo; PON EET CR\nN a PC ansaing (Roasre? V1 |\na1 DIaGNG 3 yd [ rg spre {05S )\n¢ Tseng Those / Route. Frequency\n11 eT AdEES _— [ steng!\nprep -\nMe pric RUE G&D)\n- |\nChol | Re 2 euto) IGE on RBF\nhe / = BE No A\nTT resi CRICPNERY\n(oT 2 ob Le OL\n~ HR sted J _20Dm§. —\ndh\n=a\" \\ x24\ngation 8 Advice a \\\nts lg h-2-0 (0) | Ger alg lees To {\n| Ur. JE HISHEK YADAY. §\nSN | | CS M.-GASTROENTEROLOGY J\n2h = 300 350) | | RMC: 37160 / 32012\nKael eC aoapital uitiapesletity!\nHR: her i & Research Centre, Ajmes 3\necon 17 EEE Fdpdarris\n-c 5 i\nTor = 2b © T vone wWmy RB s—= X 3U 4. 2\n1-330 (5 5 PONBVE\nBI bh (pW) (B® ¢ Perrin oom 2s a9 eo , XW\nVE TR -~ 5\noe if Ir 2-100). 6) T tandind VOM Yu wd\nht 44\nEU\npues nt Lang Alb, Srp gm\ni \\ind »\nae\nSechor -C, Panshsheel Nagar, Ajmer. Ph. edb\n. Ph. No. 2892,\n: ~Rjmer, Ph No, 9116002892, 0145-2970501 to 03, Email: info@kshetrapal\nEA a a —m ein hospital."
+    },
+    "summary": {
+      "chiefComplaint": " fever and chills. (Duration: >1 month, Severity: 5/10)",
+      "hpi": "Patient presents to OPD with  fever and chills. lasting >1 month. Severity rated at 5/10. Associated features include: Nausea / Vomiting, Profuse Sweating, Shortness of breath, Dizziness, Loss of appetite, Swelling in joints/face, Chills with fever, Sleep disturbance. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: No chronic illness. Prior Surgeries: None. Drug Allergies: Aspirin / NSAIDs (Brufen). Active Medications: Telmisartan / Amlodipine (BP), Metformin (Sugar), Atorvastatin (Cholesterol), Aspirin / Clopidogrel, Thyroxine. Previous prescription document reviewed via OCR.",
+      "ros": "Cardiac: Retrosternal chest pressure / tightness, Swelling in ankles or legs, Palpitations / Rapid heartbeat; Respiratory: Shortness of breath at rest, Wheezing or whistling sounds, Persistent cough with phlegm; GI: Heartburn / Acid reflux, Abdominal cramps or pain, Chronic constipation / Hard stool, Loose motions / Diarrhea; Neurological: Numbness / Tingling in feet or hands, Frequent dizziness or vertigo, Blurred or altered vision; Musculoskeletal: Lower back or cervical pain, Knee joint pain & crepitus, Morning joint stiffness >30 mins",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Madhyama (Medium); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    }
+  },
+  {
+    "id": "pat-1788534467724-a3ec71",
+    "token": "OPD-GEN-107",
+    "createdAt": "2026-09-04T15:07:47.724Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "Local"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "completed",
+    "consultedAt": "2026-09-04T15:07:47.742Z",
+    "doctorNotes": "Advised rest and paracetamol.",
+    "intakeData": {
+      "chiefComplaint": "Mild headache and sore throat",
+      "hpi": {
+        "duration": "1 day",
+        "severity": 3,
+        "associatedSymptoms": []
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Mild headache and sore throat (Duration: 1 day, Severity: 3/10)",
+      "hpi": "Patient presents to OPD with Mild headache and sore throat lasting 1 day. Severity rated at 3/10. Associated features include: None reported. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: No prior documented chronic conditions. Prior Surgeries: None. Drug Allergies: No known drug allergies. Active Medications: No active prescription reported.",
+      "ros": "Review of systems non-contributory for acute focal findings.",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "Routine OPD Triage (Standard Priority). Stable vitals recommended prior to consultation. No acute life-threatening red flags identified in automated intake screening."
+    },
+    "updatedAt": "2026-09-04T15:07:47.743Z"
+  },
+  {
+    "id": "pat-1788532910013-230491",
+    "token": "EMERG-107",
+    "createdAt": "2026-09-04T14:41:50.013Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "CRITICAL CARDIAC: Acute severe chest pain with high severity or breathlessness. Immediate ECG & Triage Nurse alert.",
+    "status": "Seen",
+    "doctorNotes": "follow up after 1 month ",
+    "intakeData": {
+      "chiefComplaint": "Chest pain and tightness.",
+      "hpi": {
+        "duration": ">1 month",
+        "severity": 10,
+        "associatedSymptoms": [
+          "Nausea / Vomiting",
+          "Dizziness",
+          "Loss of appetite",
+          "Sleep disturbance",
+          "Chills with fever",
+          "Swelling in joints/face",
+          "Shortness of breath",
+          "Profuse Sweating"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Type 2 Diabetes Mellitus",
+          "Hypertension (High BP)",
+          "Heart Disease / Prior Stent",
+          "Chronic Kidney Disease",
+          "Thyroid Disorder",
+          "Asthma / Breathing Problem"
+        ],
+        "allergies": "Aspirin / NSAIDs (Brufen)",
+        "currentMeds": "Metformin (Sugar), Telmisartan / Amlodipine (BP), Aspirin / Clopidogrel, Atorvastatin (Cholesterol), Thyroxine"
+      },
+      "ros": {
+        "cardiac": [
+          "Retrosternal chest pressure / tightness",
+          "Palpitations / Rapid heartbeat",
+          "Swelling in ankles or legs"
+        ],
+        "respiratory": [
+          "Shortness of breath at rest",
+          "Wheezing or whistling sounds",
+          "Persistent cough with phlegm"
+        ],
+        "gi": [
+          "Heartburn / Acid reflux",
+          "Abdominal cramps or pain",
+          "Chronic constipation / Hard stool",
+          "Loose motions / Diarrhea"
+        ],
+        "neuro": [
+          "Numbness / Tingling in feet or hands",
+          "Frequent dizziness or vertigo",
+          "Blurred or altered vision"
+        ],
+        "musculoskeletal": [
+          "Morning joint stiffness >30 mins",
+          "Knee joint pain & crepitus",
+          "Lower back or cervical pain"
+        ]
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "agni": "Mandagni (Sluggish)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "dashavidha": {
+          "bala": "Avara (Low)",
+          "satmya": "Avara (Poor)",
+          "nidra": "Ati (Excessive)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "WhatsApp Image 2026-09-04 at 8.08.34 PM.jpeg",
+      "extractedText": "vidyawati Sh antilal Memos “A B\nWT LT NS) DI'TAL\n- \"HOSPIIAY Gs\ngn DARREL RE 4 ci CENTRE = ead\n1x 4 on spEQALITY & Kt SEARCH 2 TRE nen\nses ROTECTHO LSE Unit of Kshetrapa! EYE H pital Lasik 12% __——=\nhalite ——— 19\n= GonerAIORE Token NO 2 2\n1 . 6 : 5570872028 11 Fast\nARO VII geome 224550 2508 Rate |\nKHRC-017049-2 A I ex 3619739438 cash | 4\nwar. SAYESH MATHUR Mobis NEW ECR TEROLOS i\nEEAPK MATLIRY Reg: No 37160 Panel ent 2 ie\nGis Card No = 2b\nA —— 192\n—eeay eT\n1 EE EEE\nyoy ee oe Tr | =\nor aelle= EE =\nnel =\n: = iH Yo; PON EET CR\nN a PC ansaing (Roasre? V1 |\na1 DIaGNG 3 yd [ rg spre {05S )\n¢ Tseng Those / Route. Frequency\n11 eT AdEES _— [ steng!\nprep -\nMe pric RUE G&D)\n- |\nChol | Re 2 euto) IGE on RBF\nhe / = BE No A\nTT resi CRICPNERY\n(oT 2 ob Le OL\n~ HR sted J _20Dm§. —\ndh\n=a\" \\ x24\ngation 8 Advice a \\\nts lg h-2-0 (0) | Ger alg lees To {\n| Ur. JE HISHEK YADAY. §\nSN | | CS M.-GASTROENTEROLOGY J\n2h = 300 350) | | RMC: 37160 / 32012\nKael eC aoapital uitiapesletity!\nHR: her i & Research Centre, Ajmes 3\necon 17 EEE Fdpdarris\n-c 5 i\nTor = 2b © T vone wWmy RB s—= X 3U 4. 2\n1-330 (5 5 PONBVE\nBI bh (pW) (B® ¢ Perrin oom 2s a9 eo , XW\nVE TR -~ 5\noe if Ir 2-100). 6) T tandind VOM Yu wd\nht 44\nEU\npues nt Lang Alb, Srp gm\ni \\ind »\nae\nSechor -C, Panshsheel Nagar, Ajmer. Ph. edb\n. Ph. No. 2892,\n: ~Rjmer, Ph No, 9116002892, 0145-2970501 to 03, Email: info@kshetrapal\nEA a a —m ein hospital."
+    },
+    "summary": {
+      "chiefComplaint": "Chest pain and tightness. (Duration: >1 month, Severity: 10/10)",
+      "hpi": "Patient presents to OPD with Chest pain and tightness. lasting >1 month. Severity rated at 10/10. Associated features include: Nausea / Vomiting, Dizziness, Loss of appetite, Sleep disturbance, Chills with fever, Swelling in joints/face, Shortness of breath, Profuse Sweating. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Type 2 Diabetes Mellitus, Hypertension (High BP), Heart Disease / Prior Stent, Chronic Kidney Disease, Thyroid Disorder, Asthma / Breathing Problem. Prior Surgeries: None. Drug Allergies: Aspirin / NSAIDs (Brufen). Active Medications: Metformin (Sugar), Telmisartan / Amlodipine (BP), Aspirin / Clopidogrel, Atorvastatin (Cholesterol), Thyroxine. Previous prescription document reviewed via OCR.",
+      "ros": "Cardiac: Retrosternal chest pressure / tightness, Palpitations / Rapid heartbeat, Swelling in ankles or legs; Respiratory: Shortness of breath at rest, Wheezing or whistling sounds, Persistent cough with phlegm; GI: Heartburn / Acid reflux, Abdominal cramps or pain, Chronic constipation / Hard stool, Loose motions / Diarrhea; Neurological: Numbness / Tingling in feet or hands, Frequent dizziness or vertigo, Blurred or altered vision; Musculoskeletal: Morning joint stiffness >30 mins, Knee joint pain & crepitus, Lower back or cervical pain",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Mandagni (Sluggish); Koshtha: Krura (Constipation Tendency); Bala: Avara (Low); Satmya: Avara (Poor); Nidra: Ati (Excessive). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "🚨 PRIORITY RED FLAG TRIGGERED: Acute symptoms with potential life-threatening etiology detected (Chest pain and tightness., severity 10/10). Immediate nursing triage, bedside vitals, ECG, and emergency physician evaluation initiated. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    },
+    "updatedAt": "2026-09-05T03:17:59.071Z"
+  },
+  {
+    "id": "pat-1788527140298-5347d4",
+    "token": "EMERG-106",
+    "createdAt": "2026-09-04T13:05:40.299Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Ramesh Kumar",
+      "abhaId": "14-5521-9874-3210",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+91 98765 43210",
+      "address": "Local"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "CRITICAL CARDIAC: Acute severe chest pain with high severity or breathlessness. Immediate ECG & Triage Nurse alert.",
+    "status": "Seen",
+    "doctorNotes": "Urgent bedside ECG ordered. 300mg Aspirin administered stat. Cardiology alert dispatched.",
+    "intakeData": {
+      "ayush": {
+        "dashavidha": {
+          "satmya": "Madhyama (Mixed)",
+          "bala": "Pravara (High)",
+          "nidra": "Alpa (Disturbed)"
+        },
+        "prakriti": "Vata-Pitta (Dual Dosha)",
+        "koshtha": "Krura (Constipation Tendency)",
+        "agni": "Tikshnagni (Hyperactive)",
+        "enabled": true
+      },
+      "pastHistory": {
+        "allergies": "No Known Drug Allergies (NKDA)",
+        "currentMeds": "Metformin 500mg, Telmisartan 40mg",
+        "conditions": [
+          "Hypertension (High BP)",
+          "Type 2 Diabetes Mellitus"
+        ]
+      },
+      "ros": {
+        "musculoskeletal": [],
+        "neuro": [
+          "Dizziness"
+        ],
+        "cardiac": [
+          "Retrosternal chest pressure / tightness",
+          "Palpitations / Rapid heartbeat"
+        ],
+        "gi": [],
+        "respiratory": [
+          "Shortness of breath at rest"
+        ]
+      },
+      "hpi": {
+        "duration": "<2 days",
+        "associatedSymptoms": [
+          "Profuse Sweating",
+          "Dizziness",
+          "Shortness of breath"
+        ],
+        "severity": 10
+      },
+      "chiefComplaint": "Severe crushing chest pain radiating to left jaw, profuse cold sweats"
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "Dr_Sharma_OPD_Prescription.png",
+      "extractedText": "DR. S.K. SHARMA, MD (MEDICINE) - MAX OPD CLINIC\nTAB. TELMISARTAN 40MG OD\nTAB. METFORMIN 500MG SR BD"
+    },
+    "summary": {
+      "chiefComplaint": "Severe crushing chest pain radiating to left jaw, profuse cold sweats (Duration: <2 days, Severity: 10/10)",
+      "hpi": "Patient presents to OPD with Severe crushing chest pain radiating to left jaw, profuse cold sweats lasting <2 days. Severity rated at 10/10. Associated features include: Profuse Sweating, Dizziness, Shortness of breath. No prior relief noted with OTC remedies.",
+      "pastHistory": "Chronic History: Hypertension (High BP), Type 2 Diabetes Mellitus. Prior Surgeries: None. Drug Allergies: No Known Drug Allergies (NKDA). Active Medications: Metformin 500mg, Telmisartan 40mg. Previous prescription document reviewed via OCR.",
+      "ros": "Cardiac: Retrosternal chest pressure / tightness, Palpitations / Rapid heartbeat; Respiratory: Shortness of breath at rest; Neurological: Dizziness",
+      "ayushParameters": "Prakriti: Vata-Pitta (Dual Dosha); Agni: Tikshnagni (Hyperactive); Koshtha: Krura (Constipation Tendency); Bala: Pravara (High); Satmya: Madhyama (Mixed); Nidra: Alpa (Disturbed). Clinical presentation suggests Dosha imbalance concordant with primary complaint.",
+      "flaggedConcerns": "🚨 PRIORITY RED FLAG TRIGGERED: Acute symptoms with potential life-threatening etiology detected (Severe crushing chest pain radiating to left jaw, profuse cold sweats, severity 10/10). Immediate nursing triage, bedside vitals, ECG, and emergency physician evaluation initiated. [Prescription OCR Attached: Reconciled with patient records. Check previous medications for potential interactions.]"
+    },
+    "updatedAt": "2026-09-04T13:05:40.345Z"
+  },
+  {
+    "id": "pat-seed-001",
+    "token": "EMERG-001",
+    "createdAt": "2026-09-04T12:15:00.000Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Rajesh Sharma",
+      "abhaId": "91-4829-1029-4412",
+      "age": 62,
+      "gender": "Male",
+      "phone": "+91 98101 23456",
+      "address": "B-42, Sector 15, Rohini, New Delhi"
+    },
+    "isRedFlag": true,
+    "redFlagReason": "CRITICAL: Acute crushing retrosternal chest pain radiating to left arm/jaw, breathlessness at rest (Severity 10/10). High suspicion of Acute Coronary Syndrome (ACS/STEMI). Immediate triage to Resuscitation Bay.",
+    "status": "waiting",
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Crushing chest pain radiating to left arm, severe sweating, unable to catch breath",
+      "hpi": {
+        "duration": "<2 hours",
+        "severity": 10,
+        "character": "Crushing / Vice-like retrosternal pressure",
+        "associatedSymptoms": [
+          "Shortness of breath",
+          "Profuse sweating",
+          "Dizziness",
+          "Nausea"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Hypertension (10 yrs)",
+          "Heavy smoker (30 pack-years)",
+          "Type 2 Diabetes"
+        ],
+        "surgeries": "None",
+        "allergies": "No known drug allergies",
+        "currentMeds": "Amlodipine 5mg OD"
+      },
+      "ros": {
+        "cardiac": [
+          "Severe retrosternal chest tightness",
+          "Palpitations",
+          "Radiation to left arm"
+        ],
+        "respiratory": [
+          "Orthopnea",
+          "Severe breathlessness at rest"
+        ],
+        "gi": [
+          "Mild nausea"
+        ],
+        "neuro": [
+          "Lightheadedness"
+        ],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": false
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "old_discharge_summary.jpg",
+      "extractedText": "DISCHARGE CARD - CITY CARDIAC CARE CENTRE\nPATIENT: RAJESH SHARMA, AGE: 59/M\nDIAGNOSIS: ESSENTIAL HYPERTENSION, BORDERLINE ECG CHANGES IN 2023\nECHO: LVEF 55%, MILD CONCENTRIC LVH\nADVICE: TAB AMLODIPINE 5MG OD, REGULAR BP MONITORING, LOW SALT DIET"
+    },
+    "summary": {
+      "chiefComplaint": "Crushing retrosternal chest pain radiating to left arm and jaw with acute breathlessness at rest (duration < 2 hours, severity 10/10).",
+      "hpi": "62-year-old male presents with acute onset vice-like retrosternal chest compression starting 45 minutes prior to arrival. Pain radiates down the left upper extremity and into the jaw, accompanied by profuse diaphoresis, lightheadedness, and marked shortness of breath. No relief with rest.",
+      "pastHistory": "Known hypertensive (10 years) on Amlodipine 5mg OD; Type 2 Diabetes Mellitus; 30 pack-year smoking history. Previous 2023 ECHO showed mild LVH with EF 55%. No known drug allergies.",
+      "ros": "Cardiac: Positive for crushing chest pressure, palpitations, left arm radiation. Respiratory: Positive for acute resting dyspnea, orthopnea. Neurological: Positive for dizziness. GI: Mild nausea, no vomiting.",
+      "ayushParameters": "Not applicable (General Allopathic OPD).",
+      "flaggedConcerns": "EMERGENCY RED FLAG: Classic Acute Coronary Syndrome (ACS/STEMI). Immediate 12-lead ECG, continuous telemetry, oxygenation, sublingual nitrates (if BP permits), loading dose Aspirin/Clopidogrel, and urgent cardiology consultation."
+    },
+    "updatedAt": "2026-09-04T15:00:19.312Z",
+    "consultedAt": null
+  },
+  {
+    "id": "pat-seed-002",
+    "token": "AYUSH-102",
+    "createdAt": "2026-09-04T12:25:00.000Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Sunita Patel",
+      "abhaId": "14-8832-7719-2041",
+      "age": 47,
+      "gender": "Female",
+      "phone": "+91 94250 88219",
+      "address": "Quarter 12, Type 3, AYUSH Campus, Bhopal"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "Waiting",
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Chronic bilateral knee joint pain, morning stiffness, difficulty climbing stairs (Sandhivata / Osteoarthritis)",
+      "hpi": {
+        "duration": ">6 months",
+        "severity": 6,
+        "character": "Dull aching pain with crepitus and stiffness",
+        "associatedSymptoms": [
+          "Morning stiffness >45 mins",
+          "Cracking sounds in joints",
+          "Fatigue",
+          "Cold sensitivity"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Mild Dyslipidemia"
+        ],
+        "surgeries": "Tubectomy (2012)",
+        "allergies": "Sulfa drugs",
+        "currentMeds": "Calcium Carbonate + Vit D3"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [
+          "Sluggish digestion",
+          "Occasional bloating"
+        ],
+        "neuro": [],
+        "musculoskeletal": [
+          "Bilateral knee swelling and tenderness",
+          "Crepitus on flexion",
+          "Limited range of motion"
+        ]
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Vata-Kapha (Dominant Vata)",
+        "agni": "Mandagni (Sluggish / Hypoactive metabolic fire)",
+        "koshtha": "Krura (Hard, dry stools with irregular evacuation)",
+        "dashavidha": {
+          "bala": "Madhyama (Moderate physical vitality)",
+          "satmya": "Madhyama (Mixed habituation)",
+          "nidra": "Alpa (Disturbed / shallow sleep due to nocturnal joint ache)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Bilateral knee pain with significant morning stiffness and audible crepitus lasting over 6 months (Severity 6/10).",
+      "hpi": "47-year-old female presents with progressive dull aching pain in both knee joints, worse on standing and ascending stairs. Morning stiffness persists for ~45 minutes. Symptoms significantly aggravate in cold weather and upon intake of vata-aggravating dry/cold foods.",
+      "pastHistory": "Dyslipidemia; no diabetes or hypertension. Allergy to Sulfa drugs. Currently taking Over-the-counter Calcium & Vitamin D3.",
+      "ros": "Musculoskeletal: Bilateral knee joint pain, crepitus, mild swelling. GI: Sluggish digestion and abdominal bloating. Cardiac/Resp: Normal.",
+      "ayushParameters": "Prakriti: Vata-Kapha (Vata dominant); Agni: Mandagni with Ama formation; Koshtha: Krura (constipation tendency); Bala: Madhyama; Satmya: Madhyama; Nidra: Alpa. Clinical diagnosis consistent with Sandhivata (Osteoarthritis) with Vata-Kaphaja vitiation.",
+      "flaggedConcerns": "No acute emergency red flags. Recommended for Ayurvedic protocol: Snehana-Swedana (Janu Basti with Mahanarayana taila), Deepana-Pachana (Trikatu/Shallaki formulation), and bowel regulation with Gandharva Haritaki."
+    }
+  },
+  {
+    "id": "pat-seed-003",
+    "token": "OPD-GEN-103",
+    "createdAt": "2026-09-04T12:32:00.000Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Amit Verma",
+      "abhaId": "32-9011-4523-8874",
+      "age": 34,
+      "gender": "Male",
+      "phone": "+91 97112 34901",
+      "address": "H.No 108, Model Town, Lucknow"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "Waiting",
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Dry persistent cough for 5 days, low-grade fever, throat scratchiness and mild body aches",
+      "hpi": {
+        "duration": "3-7 days",
+        "severity": 4,
+        "character": "Non-productive paroxysmal hacking cough",
+        "associatedSymptoms": [
+          "Mild fever (100°F)",
+          "Sore throat",
+          "Runny nose",
+          "Fatigue"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "None"
+        ],
+        "surgeries": "None",
+        "allergies": "No known allergies",
+        "currentMeds": "Paracetamol 650mg SOS"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [
+          "Dry irritating cough",
+          "Nasal congestion",
+          "Sore throat"
+        ],
+        "gi": [],
+        "neuro": [
+          "Mild frontal headache"
+        ],
+        "musculoskeletal": [
+          "Generalized myalgia"
+        ]
+      },
+      "ayush": {
+        "enabled": false
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Dry paroxysmal cough, low-grade intermittent fever, and sore throat for 5 days (Severity 4/10).",
+      "hpi": "34-year-old male presents with a 5-day history of non-productive cough following exposure to air conditioning and seasonal weather transition. Associated with mild pharyngeal irritation, myalgias, and fever responding transiently to antipyretics. No hemoptysis or resting dyspnea.",
+      "pastHistory": "Non-smoker, no underlying chronic cardiovascular or pulmonary illnesses. No known drug allergies.",
+      "ros": "Respiratory: Dry cough, pharyngeal erythema, rhinorrhea. General: Mild fever, myalgia. Cardiac/GI/Neuro: Unremarkable.",
+      "ayushParameters": "Not applicable.",
+      "flaggedConcerns": "No red flags. Clinical impression indicates acute upper respiratory tract infection / viral pharyngobronchitis. Symptomatic therapy, warm steam inhalation, hydration, and review if fever persists >7 days."
+    }
+  },
+  {
+    "id": "pat-seed-004",
+    "token": "AYUSH-104",
+    "createdAt": "2026-09-04T12:38:00.000Z",
+    "department": "AYUSH OPD",
+    "patient": {
+      "name": "Meena Devi",
+      "abhaId": "65-1294-8830-1123",
+      "age": 52,
+      "gender": "Female",
+      "phone": "+91 98261 40592",
+      "address": "Lane 4, Gandhi Nagar, Jaipur"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "In Consultation",
+    "doctorNotes": "Advised Pitta-shamaka diet chart. Started Kamadudha Rasa & Avipattikar Churna.",
+    "intakeData": {
+      "chiefComplaint": "Severe retrosternal heartburn, acid regurgitation, sour belching and nausea after meals (Amlapitta)",
+      "hpi": {
+        "duration": "1-4 weeks",
+        "severity": 7,
+        "character": "Burning retrosternal sensation aggravated 1 hour post meals and nocturnal recumbency",
+        "associatedSymptoms": [
+          "Sour eructations",
+          "Epigastric discomfort",
+          "Nausea",
+          "Headache with burning eyes"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Essential Hypertension (controlled)"
+        ],
+        "surgeries": "None",
+        "allergies": "No known allergies",
+        "currentMeds": "Telmisartan 40mg OD"
+      },
+      "ros": {
+        "cardiac": [],
+        "respiratory": [],
+        "gi": [
+          "Heartburn / pyrosis",
+          "Acid reflux",
+          "Sour water brash",
+          "Bloating"
+        ],
+        "neuro": [
+          "Throbbing temporal headache during acidity attacks"
+        ],
+        "musculoskeletal": []
+      },
+      "ayush": {
+        "enabled": true,
+        "prakriti": "Pitta-dominant (Pitta-Vata)",
+        "agni": "Tikshnagni (Hyperactive / intense burning metabolic fire)",
+        "koshtha": "Mridu (Soft, loose and frequent bowel motions)",
+        "dashavidha": {
+          "bala": "Pravara (Good constitutional stamina)",
+          "satmya": "Madhyama (Intolerant to pungent, salty, fermented foods)",
+          "nidra": "Sukha (Satisfactory sleep unless awakened by reflux)"
+        }
+      }
+    },
+    "ocrData": {
+      "hasDocument": false,
+      "fileName": null,
+      "extractedText": ""
+    },
+    "summary": {
+      "chiefComplaint": "Persistent retrosternal pyrosis (heartburn), sour water brash, and postprandial acid regurgitation for 3 weeks (Severity 7/10).",
+      "hpi": "52-year-old female presents with recurrent burning in the epigastrium and retrosternal region, peaking 1 to 2 hours after food intake and aggravated by fried, spicy, or fermented meals. Accompanied by sour belching and occasional nausea. No hematemesis, melena, or dysphagia.",
+      "pastHistory": "Known hypertensive well-managed on Telmisartan 40mg OD. No history of peptic ulcer disease.",
+      "ros": "GI: Heartburn, sour reflux, nausea. Neuro: Mild throbbing headache associated with reflux episodes. Cardiac: No exertional chest pain.",
+      "ayushParameters": "Prakriti: Pitta dominant; Agni: Tikshnagni (intense, acidic digestive fire); Koshtha: Mridu (frequent/soft motions); Satmya: Katu-Amla-Lavana asatmya. Classical presentation of Urdhwaga Amlapitta (Gastroesophageal Reflux Disease with Pitta vitiation).",
+      "flaggedConcerns": "No emergency red flags. Advised avoidance of Ushna, Tikshna, and Vidahi ahara. Recommended Avipattikar Churna with coconut water or milk, Kamadudha Rasa, and lifestyle guidance (Shatapawali, early light dinner)."
+    }
+  },
+  {
+    "id": "pat-seed-005",
+    "token": "OPD-GEN-105",
+    "createdAt": "2026-09-04T12:44:00.000Z",
+    "department": "General OPD",
+    "patient": {
+      "name": "Vikram Singh",
+      "abhaId": "78-4392-5501-9982",
+      "age": 68,
+      "gender": "Male",
+      "phone": "+91 99105 84310",
+      "address": "C-14, Green Park Extension, New Delhi"
+    },
+    "isRedFlag": false,
+    "redFlagReason": null,
+    "status": "Waiting",
+    "doctorNotes": "",
+    "intakeData": {
+      "chiefComplaint": "Bilateral burning numbness & tingling in both feet (diabetic peripheral neuropathy), routine 3-month follow-up",
+      "hpi": {
+        "duration": ">1 month",
+        "severity": 5,
+        "character": "Glove-and-stocking paresthesias, worse at night",
+        "associatedSymptoms": [
+          "Numbness in toes",
+          "Tingling sensation",
+          "General fatigue",
+          "Mild blurred vision"
+        ]
+      },
+      "pastHistory": {
+        "conditions": [
+          "Type 2 Diabetes Mellitus (14 years)",
+          "Hypertension (8 years)"
+        ],
+        "surgeries": "Cataract surgery right eye (2024)",
+        "allergies": "No known allergies",
+        "currentMeds": "Metformin 1000mg BD, Glimepiride 2mg OD, Telmisartan 40mg OD"
+      },
+      "ros": {
+        "cardiac": [
+          "Stable BP, no palpitations"
+        ],
+        "respiratory": [
+          "Normal"
+        ],
+        "gi": [
+          "Normal appetite"
+        ],
+        "neuro": [
+          "Bilateral feet numbness and tingling sensation",
+          "Decreased pinprick sensation in lower extremities"
+        ],
+        "musculoskeletal": [
+          "Mild stiffness in ankle joints"
+        ]
+      },
+      "ayush": {
+        "enabled": false
+      }
+    },
+    "ocrData": {
+      "hasDocument": true,
+      "fileName": "prescription_slip_nov2025.jpg",
+      "extractedText": "DR. RAJESH CHOPRA, MD (INTERNAL MEDICINE)\nCLINIC: DIABETES & METABOLIC CARE, GREEN PARK\nPATIENT: VIKRAM SINGH, 68/M | DATE: 12-NOV-2025\nRX:\n1. TAB. GLUCOPHAGE (METFORMIN) 1000MG - 1 TAB BD PC\n2. TAB. AMARYL (GLIMEPIRIDE) 2MG - 1 TAB OD BEFORE BREAKFAST\n3. TAB. TELMA (TELMISARTAN) 40MG - 1 TAB OD MORNING\nLABS:\nFBS: 176 MG/DL | PPBS: 238 MG/DL | HBA1C: 8.4%\nLIPID PROFILE: TC 210, LDL 132, TRIGLYCERIDES 188\nADVICE: T. PREGABALIN 75MG HS FOR NEUROPATHY, STRICT DIET CONTROL, FOOT CARE"
+    },
+    "summary": {
+      "chiefComplaint": "Bilateral symmetrical feet numbness, tingling, and burning dysesthesias for >4 months in a chronic diabetic patient.",
+      "hpi": "68-year-old male with long-standing Type 2 Diabetes presents for routine quarterly review and evaluation of nocturnal burning pain and sensory loss in both lower extremities extending to mid-shins. Denies focal motor weakness, leg ulcerations, or claudication.",
+      "pastHistory": "T2DM for 14 years; Hypertension for 8 years; Post-cataract surgery (2024). Current medications: Metformin 1000mg BD, Glimepiride 2mg OD, Telmisartan 40mg OD.",
+      "ros": "Neurological: Symmetrical glove-and-stocking sensory deficit, burning paresthesias. Visual: Occasional blurriness. Cardiovascular/Renal: No chest pain or edema.",
+      "ayushParameters": "Not applicable.",
+      "flaggedConcerns": "No acute life-threatening emergency. High concern for suboptimally controlled Diabetes Mellitus (HbA1c 8.4%) with established Diabetic Sensorimotor Polyneuropathy. Recommend adjusting glycemic regimen, formal monofilament test, screening for microalbuminuria, and initiating Pregabalin/Duloxetine with diabetic foot education."
+    }
+  }
+]

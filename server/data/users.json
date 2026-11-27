@@ -1,0 +1,32 @@
+[
+  {
+    "id": "staff-doc-001",
+    "username": "doctor1",
+    "password": "password123",
+    "role": "doctor",
+    "name": "Dr. A. K. Sen",
+    "designation": "Chief OPD Consultant & Cardiologist",
+    "department": "General Medicine OPD",
+    "regNumber": "MCI-55219"
+  },
+  {
+    "id": "staff-doc-002",
+    "username": "doctor2",
+    "password": "password123",
+    "role": "doctor",
+    "name": "Dr. Priya Sharma",
+    "designation": "Senior Ayurvedic Vaidya (MD Kayachikitsa)",
+    "department": "AYUSH OPD",
+    "regNumber": "AYUSH-9941"
+  },
+  {
+    "id": "staff-nurse-001",
+    "username": "nurse1",
+    "password": "password123",
+    "role": "nurse",
+    "name": "Sister Mary Joseph",
+    "designation": "Triage & Emergency Nurse Lead",
+    "department": "OPD Triage Station",
+    "regNumber": "INC-77210"
+  }
+]
